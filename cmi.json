@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1797600218,
+    "files": [
+      {
+        "filename": "PixelOS_cmi-17-20261218-1423.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "ota_property_files": "metadata:69:327,metadata.pb:464:205",
+        "sha256": "f6ddfe1f34e0300dec209433fa384820feb356883492107a4cc0e29e4164126d",
+        "size": 2925041854,
+        "url": "https://downloads.sourceforge.net/project/cmi_pixelos/cmi/20261218-1423/PixelOS_cmi-17-20261218-1423.zip"
+      }
+    ],
+    "version": "PixelOS_cmi-17.0-20261218-1323"
+  }
+]
