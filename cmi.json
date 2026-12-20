@@ -1,27 +1,27 @@
 [
   {
-    "datetime": 1797765610,
+    "datetime": 1797778356,
     "files": [
       {
-        "filename": "PixelOS_cmi-17-20261220-1220.zip",
+        "filename": "PixelOS_cmi-17-20261220-1552.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
         "ota_property_files": "metadata:69:327,metadata.pb:464:205",
-        "sha256": "1e718369e4f37da61a5aee623ff5fdd5d163e0ba5a5a50dc994c95a425fa2ef8",
-        "size": 2925048838,
-        "url": "https://ota.karlm4rx.de/cmi/20261220-1220/PixelOS_cmi-17-20261220-1220.zip"
+        "sha256": "9f3f95d61d055298939eefaa3fd8234f470ff66ab71857e79ae77a1db37310bb",
+        "size": 2925037937,
+        "url": "https://ota.karlm4rx.de/cmi/20261220-1552/PixelOS_cmi-17-20261220-1552.zip"
       }
     ],
-    "version": "PixelOS_cmi-17.0-20261220-1120",
+    "version": "PixelOS_cmi-17.0-20261220-1452",
     "incremental": [
       {
-        "filename": "PixelOS_cmi-17-20261220-1220-incremental-from-20261219-1918.zip",
+        "filename": "PixelOS_cmi-17-20261220-1552-incremental-from-20261220-1220.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
         "ota_property_files": "metadata:69:455,metadata.pb:592:301",
-        "sha256": "bfc30dc2514ee9490ad1c955993c3c92a4187c53225a490d89feaf5de756cce3",
-        "size": 22690620,
-        "url": "https://github.com/karlm4rx/pixelos_cmi_ota/releases/download/20261220-1220/PixelOS_cmi-17-20261220-1220-incremental-from-20261219-1918.zip"
+        "sha256": "622390a25683eccb377756a78b7cee57fb9ebf396780d4bbfa7f0317a0e7b8ba",
+        "size": 21491088,
+        "url": "https://github.com/karlm4rx/pixelos_cmi_ota/releases/download/20261220-1552/PixelOS_cmi-17-20261220-1552-incremental-from-20261220-1220.zip"
       }
     ]
   }
